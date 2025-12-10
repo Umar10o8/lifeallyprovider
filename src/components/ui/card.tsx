@@ -25,13 +25,8 @@ export function CardTitle({ className = "", children }) {
   );
 }
 
-export function CardDescription({ className = "", children }) {
-  return (
-    <p className={`text-sm text-gray-500 ${className}`}>
-      {children}
-    </p>
-  );
-}
+
+
 
 export function CardContent({ className = "", children }) {
   return (

@@ -5,7 +5,7 @@ const Sidebar = () => {
   return (
     <div className="w-full bg-sidebar h-full flex flex-col">
       <div className="p-6">
-        <h1 className="text-sidebar-foreground text-2xl font-bold">Life Ally</h1>
+        <h1 className="text-sidebar-foreground text-2xl font-bold">Umar</h1>
       </div>
       
       <nav className="flex-1 px-3">
